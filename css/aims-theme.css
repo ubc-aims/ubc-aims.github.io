@@ -1,0 +1,79 @@
+/* Proposed AIMS theme. Load after the existing css/style.css. */
+:root {
+  --aims-burgundy: #701B2B;
+  --aims-crimson: #B3263E;
+  --aims-logo-red: #B5151B;
+  --aims-rose: #D88B96;
+  --aims-pale-rose: #F8E8EB;
+  --aims-ivory: #FAF9F7;
+  --aims-charcoal: #202024;
+  --aims-white: #FFFFFF;
+  --aims-ink: #403B3C;
+  --aims-line: #E5D8D9;
+  --aims-dark-bg: #121212;
+  --aims-dark-surface: #1C1C1C;
+  --aims-dark-alt: #242424;
+  --aims-dark-accent: #F27478;
+  --aims-dark-hover: #F7979A;
+  --aims-dark-text: #F3F1F1;
+  --aims-dark-muted: #C9C3C4;
+  --aims-dark-line: #333333;
+}
+:root {
+  --accent: #B3263E;
+  --accent-hover: #701B2B;
+  --bg: #FAF9F7;
+  --surface: #FFFFFF;
+  --surface-alt: #F8E8EB;
+  --surface-hover: #F2DFE3;
+  --surface-pill: #F8E8EB;
+  --heading: #202024;
+  --text: #202024;
+  --ink: #403B3C;
+  --line: #E5D8D9;
+  --line-hover: #B3263E;
+  --btn-bg: #B3263E;
+  --btn-hover: #701B2B;
+  --btn-fg: #FFFFFF;
+  --sec-btn-bg: transparent;
+  --sec-btn-hover: #F8E8EB;
+  --band-bg: #701B2B;
+  --band-fg: #FFFFFF;
+  --band-muted: #F8E8EB;
+  --band-eyebrow: #F3C5CC;
+  --band-btn-bg: #FFFFFF;
+  --band-btn-hover: #F8E8EB;
+  --band-btn-fg: #701B2B;
+  --logo-bg: #FFFFFF;
+  --shadow-header: rgba(32,32,36,.07);
+  --shadow-card: rgba(32,32,36,.09);
+}
+[data-theme="dark"] {
+  --accent: #F27478;
+  --accent-hover: #F7979A;
+  --bg: #121212;
+  --surface: #1C1C1C;
+  --surface-alt: #242424;
+  --surface-hover: #2C2C2C;
+  --surface-pill: #3A191B;
+  --heading: #FFFFFF;
+  --text: #F3F1F1;
+  --ink: #C9C3C4;
+  --line: #333333;
+  --line-hover: #F27478;
+  --btn-bg: #F27478;
+  --btn-hover: #F7979A;
+  --btn-fg: #121212;
+  --sec-btn-bg: transparent;
+  --sec-btn-hover: #242424;
+  --band-bg: #28171C;
+  --band-fg: #FFFFFF;
+  --band-muted: #E7C9CE;
+  --band-eyebrow: #F27478;
+  --band-btn-bg: #F27478;
+  --band-btn-hover: #F7979A;
+  --band-btn-fg: #121212;
+  --logo-bg: #FFFFFF;
+  --shadow-header: rgba(0,0,0,.45);
+  --shadow-card: rgba(0,0,0,.4);
+}

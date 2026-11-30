@@ -353,6 +353,7 @@ function groupTimelineEvents(events) {
       id: first.id || "",
       title: first.title || "",
       isoDate: first.isoDate || "",
+      dateTbc: group.items.some(ev => ev.dateTbc === true),
       date: first.date || "",
       time: times.join(", "),
       location: locations.join(", "),
@@ -469,7 +470,7 @@ async function initEvents() {
       if (ev.id) item.id = ev.id;
 
       const textCol = createEl("div", "timeline-text");
-      const timeEl = createEl("time", "timeline-date", formatFullDate(ev.isoDate));
+      const timeEl = createEl("time", "timeline-date", ev.dateTbc && ev.date ? ev.date : formatFullDate(ev.isoDate));
       if (ev.isoDate) timeEl.dateTime = ev.isoDate;
       textCol.append(timeEl);
 

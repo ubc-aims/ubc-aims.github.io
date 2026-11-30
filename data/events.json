@@ -14,10 +14,6 @@
       "height": 1350,
       "alt": "Poster for AI in Radiology: From Innovation to Clinical Practice on Tuesday, November 24, 2026 at UBC Medical Student & Alumni Centre (MSAC)"
     },
-    "link": {
-      "label": "RSVP for AI in Radiology",
-      "url": "https://forms.gle/8PVo5FBpEFgAXbEj8"
-    },
     "instagram": [
       "https://www.instagram.com/p/Dffi0v_SN0w/"
     ]
@@ -57,7 +53,8 @@
     "isoDate": "2027-03-01",
     "date": "March 2027 (date to be confirmed)",
     "description": "National student datathon on AI in healthcare, building on the 2026 datathon.",
-    "instagram": []
+    "instagram": [],
+    "dateTbc": true
   },
   {
     "id": "ai-future-medicine",
@@ -65,10 +62,10 @@
     "isoDate": "2026-11-21",
     "date": "November 21-22, 2026",
     "location": "UBC Robson Square, Vancouver",
-    "description": "A cross-disciplinary symposium on improving health with AI implemented safely, ethically and responsibly, with expert panels, hands-on workshops and keynotes by Dr. Danièle Behn Smith and Dr. Leo Celi.",
+    "description": "A cross-disciplinary symposium on improving health with AI implemented safely, ethically and responsibly, with expert panels, hands-on workshops and keynotes by Dr. Danièle Behn Smith and Dr. Leo Celi. UBC AIMS presented at the symposium and helped organise it. It was hosted by UBC DASH.",
     "link": {
       "url": "https://tinyurl.com/DASHaifom",
-      "label": "Learn more and register"
+      "label": "Event page"
     },
     "instagram": [
       "https://www.instagram.com/p/DfWEhjjxin7/"
