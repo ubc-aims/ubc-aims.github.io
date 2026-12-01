@@ -37,10 +37,6 @@
     "date": "October 2-3, 2026",
     "location": "Life Sciences Centre, UBC Vancouver",
     "description": "A two-day national datathon on data science and AI for real-world healthcare challenges, hosted at UBC by the UBC Data Science and Health (DASH) Research Cluster, UBC Department of Computer Science, UBC MedData Research Society and UBC AIMS, and led nationally by T-CAIREM at the University of Toronto. It brought together 161 students from across Canada, 70 of them from BC.",
-    "link": {
-      "label": "Event website",
-      "url": "https://meddata2026.my.canva.site/"
-    },
     "instagram": [
       "https://www.instagram.com/p/DdItekHGx24/",
       "https://www.instagram.com/p/DeK6WaxGRi7/",
@@ -86,6 +82,10 @@
     "title": "MedData Datathon 2026",
     "isoDate": "2026-03-07",
     "date": "March 2026",
-    "description": "Student health datathon held in March 2026."
+    "description": "Student health datathon held in March 2026.",
+    "link": {
+      "label": "Event website",
+      "url": "https://meddata2026.my.canva.site/"
+    }
   }
 ]
