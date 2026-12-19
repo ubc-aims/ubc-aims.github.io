@@ -65,6 +65,16 @@
     },
     "instagram": [
       "https://www.instagram.com/p/DfWEhjjxin7/"
+    ],
+    "links": [
+      {
+        "url": "https://datascienceandhealth.ubc.ca/events/ai-future-medicine-2026",
+        "label": "UBC DASH event page"
+      },
+      {
+        "url": "https://www.canva.com/design/DAHdD99I2oc/kzwKvdbLj_YWRFEQE6MKCg/view",
+        "label": "UBC AIMS presentation slides"
+      }
     ]
   },
   {
